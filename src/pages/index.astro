@@ -1,4 +1,6 @@
 ---
+import Navbar from "../components/Navbar.astro";
+
 const nama = "FAJAR";
 const profesi = "Web Developer • IT Support • Digital Creator";
 
@@ -67,22 +69,7 @@ const skills = [
   </head>
 
   <body>
-    <header class="navbar">
-      <a
-        class="logo"
-        href="#home"
-        aria-label="Kembali ke beranda"
-      >
-        F<span>.</span>
-      </a>
-
-      <nav aria-label="Navigasi utama">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+    <Navbar />
 
     <main>
       <!-- HERO -->
@@ -127,7 +114,10 @@ const skills = [
         </div>
 
         <div class="status-card">
-          <span class="status-dot"></span>
+          <span
+            class="status-dot"
+            aria-hidden="true"
+          ></span>
 
           <div>
             <p class="status-label">STATUS</p>
@@ -324,13 +314,10 @@ const skills = [
       const title = document.querySelector("[data-parallax]");
 
       const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
+        "(prefers-reduced-motion: reduce)",
       ).matches;
 
-      if (
-        title instanceof HTMLElement &&
-        !reducedMotion
-      ) {
+      if (title instanceof HTMLElement && !reducedMotion) {
         window.addEventListener("pointermove", (event) => {
           const x =
             (event.clientX / window.innerWidth - 0.5) * 18;
@@ -342,13 +329,10 @@ const skills = [
             `translate3d(${x}px, ${y}px, 0)`;
         });
 
-        document.body.addEventListener(
-          "pointerleave",
-          () => {
-            title.style.transform =
-              "translate3d(0, 0, 0)";
-          }
-        );
+        document.body.addEventListener("pointerleave", () => {
+          title.style.transform =
+            "translate3d(0, 0, 0)";
+        });
       }
     </script>
   </body>
@@ -387,87 +371,6 @@ const skills = [
 
   a {
     color: inherit;
-  }
-
-  /* NAVBAR */
-
-  .navbar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 20;
-
-    width: 100%;
-    min-height: 82px;
-    padding: 0 clamp(24px, 6vw, 96px);
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    background:
-      linear-gradient(
-        180deg,
-        rgba(7, 11, 18, 0.94),
-        rgba(7, 11, 18, 0)
-      );
-  }
-
-  .logo {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 28px;
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  .logo span {
-    color: var(--primary);
-  }
-
-  nav {
-    display: flex;
-    align-items: center;
-    gap: clamp(18px, 3vw, 42px);
-  }
-
-  nav a {
-    position: relative;
-
-    color: var(--text-muted);
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-
-    text-decoration: none;
-    text-transform: uppercase;
-
-    transition:
-      color 180ms ease,
-      transform 180ms ease;
-  }
-
-  nav a::after {
-    content: "";
-
-    position: absolute;
-    right: 0;
-    bottom: -8px;
-    left: 0;
-
-    height: 1px;
-
-    background: var(--primary);
-    transform: scaleX(0);
-    transition: transform 180ms ease;
-  }
-
-  nav a:hover {
-    color: var(--text);
-    transform: translateY(-2px);
-  }
-
-  nav a:hover::after {
-    transform: scaleX(1);
   }
 
   /* HERO */
@@ -526,6 +429,13 @@ const skills = [
     background-size: 64px 64px;
 
     mask-image:
+      radial-gradient(
+        circle at center,
+        black,
+        transparent 75%
+      );
+
+    -webkit-mask-image:
       radial-gradient(
         circle at center,
         black,
@@ -937,6 +847,10 @@ const skills = [
     gap: 14px;
   }
 
+  .profile-identity {
+    min-width: 0;
+  }
+
   .profile-identity h2 {
     margin: 0;
 
@@ -1156,6 +1070,7 @@ const skills = [
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 12px;
 
     background:
       rgba(40, 53, 86, 0.82);
@@ -1171,6 +1086,7 @@ const skills = [
     color: var(--text-muted);
 
     font-size: 9px;
+    text-align: right;
     text-transform: uppercase;
   }
 
@@ -1353,14 +1269,6 @@ const skills = [
   /* MOBILE */
 
   @media (max-width: 760px) {
-    .navbar {
-      min-height: 70px;
-    }
-
-    nav {
-      display: none;
-    }
-
     .hero {
       padding-top: 110px;
     }
@@ -1406,10 +1314,6 @@ const skills = [
       font-size: 48px;
     }
 
-    .profile-description {
-      grid-column: 1 / -1;
-    }
-
     .journey-story {
       padding: 24px 19px;
       grid-template-columns: 1fr;
@@ -1452,10 +1356,6 @@ const skills = [
     .avatar-frame {
       width: 120px;
       height: 120px;
-    }
-
-    .profile-description {
-      grid-column: auto;
     }
 
     .statistics-grid {
