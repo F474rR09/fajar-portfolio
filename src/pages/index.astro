@@ -1,17 +1,1485 @@
 ---
+const nama = "FAJAR";
+const profesi = "Web Developer • IT Support • Digital Creator";
 
+const journeyLevel = 1;
+const journeyProgress = 20;
+
+const statistics = [
+  {
+    value: "01",
+    label: "Projects",
+  },
+  {
+    value: "01",
+    label: "Achievements",
+  },
+  {
+    value: "2026",
+    label: "Journey Started",
+  },
+  {
+    value: "∞",
+    label: "Learning",
+  },
+];
+
+const skills = [
+  "Astro",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "Laravel",
+  "WordPress",
+  "Git",
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="description"
+      content="Portofolio, publikasi karya, dan perjalanan profesional Fajar."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>{nama} | Portfolio</title>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <a
+        class="logo"
+        href="#home"
+        aria-label="Kembali ke beranda"
+      >
+        F<span>.</span>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-background" aria-hidden="true">
+          <div class="grid"></div>
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="noise"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span></span>
+            PERSONAL PORTFOLIO
+          </p>
+
+          <h1 data-parallax>{nama}</h1>
+
+          <p class="profession">{profesi}</p>
+
+          <p class="introduction">
+            Saya membangun, mengelola, dan mengembangkan solusi digital
+            yang fungsional, aman, dan mudah digunakan.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="#projects"
+            >
+              Lihat Karya
+            </a>
+
+            <a
+              class="button button-secondary"
+              href="#about"
+            >
+              Tentang Saya
+            </a>
+          </div>
+        </div>
+
+        <div class="status-card">
+          <span class="status-dot"></span>
+
+          <div>
+            <p class="status-label">STATUS</p>
+
+            <p class="status-value">
+              Available for Collaboration
+            </p>
+          </div>
+        </div>
+
+        <a
+          class="scroll-indicator"
+          href="#about"
+        >
+          <span>SCROLL TO EXPLORE</span>
+          <span class="scroll-line"></span>
+        </a>
+      </section>
+
+      <!-- PROFILE / ABOUT -->
+      <section class="profile-section" id="about">
+        <div class="profile-container">
+          <header class="profile-header">
+            <div class="avatar-frame">
+              <div class="avatar-placeholder">
+                <span>F</span>
+              </div>
+
+              <span
+                class="online-indicator"
+                aria-label="Currently building"
+              ></span>
+            </div>
+
+            <div class="profile-identity">
+              <div class="profile-name-row">
+                <h2>Fajar</h2>
+
+                <span class="profile-status">
+                  Currently Building
+                </span>
+              </div>
+
+              <p class="profile-location">
+                🇮🇩 Indonesia
+              </p>
+
+              <p class="profile-role">
+                {profesi}
+              </p>
+
+              <p class="profile-description">
+                Former gamer, current builder. Saya memulai perjalanan
+                baru untuk mengubah semangat mengejar achievement di
+                dalam game menjadi pencapaian nyata melalui teknologi,
+                kreativitas, dan pembelajaran.
+              </p>
+            </div>
+
+            <aside class="level-card">
+              <p class="level-title">
+                Journey Level
+              </p>
+
+              <div class="level-number">
+                {journeyLevel}
+              </div>
+
+              <div
+                class="level-progress"
+                style={`--progress: ${journeyProgress}%`}
+              >
+                <span></span>
+              </div>
+
+              <p class="level-caption">
+                Next milestone: publish this portfolio.
+              </p>
+            </aside>
+          </header>
+
+          <section class="journey-story">
+            <div>
+              <p class="journey-label">
+                NEW JOURNEY INITIALIZED
+              </p>
+
+              <h2>
+                From Virtual Achievements
+                <span>to Real-World Achievements.</span>
+              </h2>
+
+              <p>
+                Dulu saya menikmati perjalanan menyelesaikan tantangan,
+                meningkatkan level, dan mengumpulkan achievement di
+                dalam game. Sekarang saya membawa semangat tersebut ke
+                dunia nyata dengan membangun proyek, meningkatkan
+                kemampuan, dan mendokumentasikan setiap pencapaian.
+              </p>
+            </div>
+
+            <div
+              class="new-game-card"
+              aria-hidden="true"
+            >
+              <strong>01</strong>
+              <span>NEW GAME</span>
+            </div>
+          </section>
+
+          <div class="profile-content">
+            <section class="profile-panel">
+              <header class="panel-header">
+                <h3>Career Replay 2026</h3>
+                <span>Real-Life Progress</span>
+              </header>
+
+              <div class="statistics-grid">
+                {
+                  statistics.map((statistic) => (
+                    <article class="statistic-card">
+                      <strong>{statistic.value}</strong>
+                      <span>{statistic.label}</span>
+                    </article>
+                  ))
+                }
+              </div>
+            </section>
+
+            <aside class="profile-sidebar">
+              <header class="panel-header">
+                <h3>Skill Badges</h3>
+                <span>{skills.length}</span>
+              </header>
+
+              <div class="skill-list">
+                {
+                  skills.map((skill) => (
+                    <span>{skill}</span>
+                  ))
+                }
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section
+        class="placeholder-section"
+        id="projects"
+      >
+        <p class="section-number">02</p>
+
+        <h2>Selected Projects</h2>
+
+        <p>
+          Karya website, sistem informasi, dan proyek pilihan akan
+          ditampilkan di sini.
+        </p>
+      </section>
+
+      <!-- PUBLICATIONS -->
+      <section
+        class="placeholder-section"
+        id="publications"
+      >
+        <p class="section-number">03</p>
+
+        <h2>Publications</h2>
+
+        <p>
+          Artikel, dokumentasi, dan publikasi karya akan ditampilkan di
+          sini.
+        </p>
+      </section>
+
+      <!-- CONTACT -->
+      <section
+        class="placeholder-section"
+        id="contact"
+      >
+        <p class="section-number">04</p>
+
+        <h2>Contact</h2>
+
+        <p>
+          Informasi kontak dan media sosial akan ditampilkan di sini.
+        </p>
+      </section>
+    </main>
+
+    <script>
+      const title = document.querySelector("[data-parallax]");
+
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+      if (
+        title instanceof HTMLElement &&
+        !reducedMotion
+      ) {
+        window.addEventListener("pointermove", (event) => {
+          const x =
+            (event.clientX / window.innerWidth - 0.5) * 18;
+
+          const y =
+            (event.clientY / window.innerHeight - 0.5) * 18;
+
+          title.style.transform =
+            `translate3d(${x}px, ${y}px, 0)`;
+        });
+
+        document.body.addEventListener(
+          "pointerleave",
+          () => {
+            title.style.transform =
+              "translate3d(0, 0, 0)";
+          }
+        );
+      }
+    </script>
+  </body>
 </html>
+
+<style is:global>
+  :root {
+    --background: #070b12;
+    --background-soft: #0d1420;
+    --surface: rgba(20, 31, 46, 0.72);
+
+    --primary: #66c0f4;
+    --primary-light: #8bd5ff;
+
+    --text: #f4f8fc;
+    --text-muted: #9cabbd;
+
+    --border: rgba(139, 213, 255, 0.17);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Poppins", sans-serif;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  /* NAVBAR */
+
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+
+    width: 100%;
+    min-height: 82px;
+    padding: 0 clamp(24px, 6vw, 96px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background:
+      linear-gradient(
+        180deg,
+        rgba(7, 11, 18, 0.94),
+        rgba(7, 11, 18, 0)
+      );
+  }
+
+  .logo {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .logo span {
+    color: var(--primary);
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 3vw, 42px);
+  }
+
+  nav a {
+    position: relative;
+
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    transition:
+      color 180ms ease,
+      transform 180ms ease;
+  }
+
+  nav a::after {
+    content: "";
+
+    position: absolute;
+    right: 0;
+    bottom: -8px;
+    left: 0;
+
+    height: 1px;
+
+    background: var(--primary);
+    transform: scaleX(0);
+    transition: transform 180ms ease;
+  }
+
+  nav a:hover {
+    color: var(--text);
+    transform: translateY(-2px);
+  }
+
+  nav a:hover::after {
+    transform: scaleX(1);
+  }
+
+  /* HERO */
+
+  .hero {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 100svh;
+    padding: 130px 24px 90px;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+  }
+
+  .hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    overflow: hidden;
+
+    background:
+      linear-gradient(
+        180deg,
+        rgba(8, 13, 21, 0.1),
+        var(--background)
+      ),
+      radial-gradient(
+        circle at center,
+        #142e47 0%,
+        #0a111c 45%,
+        #070b12 75%
+      );
+  }
+
+  .grid {
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.2;
+
+    background-image:
+      linear-gradient(
+        rgba(102, 192, 244, 0.08) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        90deg,
+        rgba(102, 192, 244, 0.08) 1px,
+        transparent 1px
+      );
+
+    background-size: 64px 64px;
+
+    mask-image:
+      radial-gradient(
+        circle at center,
+        black,
+        transparent 75%
+      );
+  }
+
+  .orb {
+    position: absolute;
+
+    border-radius: 50%;
+    filter: blur(90px);
+
+    animation:
+      float 9s ease-in-out infinite alternate;
+  }
+
+  .orb-one {
+    top: 8%;
+    left: 15%;
+
+    width: 320px;
+    height: 320px;
+
+    background: rgba(30, 135, 205, 0.18);
+  }
+
+  .orb-two {
+    right: 8%;
+    bottom: 4%;
+
+    width: 380px;
+    height: 380px;
+
+    background: rgba(55, 97, 175, 0.15);
+    animation-delay: -4s;
+  }
+
+  .noise {
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.05;
+    pointer-events: none;
+
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.75'/%3E%3C/svg%3E");
+  }
+
+  .hero-content {
+    width: min(100%, 1100px);
+    text-align: center;
+  }
+
+  .eyebrow {
+    margin: 0 0 28px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--primary-light);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.34em;
+  }
+
+  .eyebrow span {
+    width: 36px;
+    height: 1px;
+
+    background: var(--primary);
+  }
+
+  h1 {
+    margin: 0;
+
+    color: transparent;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(74px, 18vw, 240px);
+    font-weight: 700;
+    line-height: 0.8;
+    letter-spacing: -0.07em;
+
+    background:
+      linear-gradient(
+        180deg,
+        #ffffff 8%,
+        #bcd9eb 48%,
+        #587c96 100%
+      );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    filter:
+      drop-shadow(
+        0 20px 45px rgba(31, 132, 197, 0.22)
+      );
+
+    transition: transform 150ms linear;
+    user-select: none;
+  }
+
+  .profession {
+    margin: 36px 0 0;
+
+    color: var(--primary-light);
+
+    font-size: clamp(14px, 2vw, 18px);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+
+  .introduction {
+    width: min(100%, 650px);
+    margin: 20px auto 0;
+
+    color: var(--text-muted);
+
+    font-size: clamp(14px, 1.8vw, 17px);
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    margin-top: 34px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .button {
+    min-width: 154px;
+    padding: 13px 22px;
+
+    border: 1px solid transparent;
+    border-radius: 4px;
+
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+
+    text-decoration: none;
+
+    transition:
+      transform 180ms ease,
+      background 180ms ease,
+      border-color 180ms ease,
+      box-shadow 180ms ease;
+  }
+
+  .button:hover {
+    transform: translateY(-3px);
+  }
+
+  .button-primary {
+    background:
+      linear-gradient(
+        135deg,
+        #66c0f4,
+        #2b7aaa
+      );
+
+    color: #05101a;
+
+    box-shadow:
+      0 12px 32px rgba(67, 170, 228, 0.2);
+  }
+
+  .button-primary:hover {
+    box-shadow:
+      0 18px 42px rgba(67, 170, 228, 0.33);
+  }
+
+  .button-secondary {
+    border-color: var(--border);
+
+    background: rgba(13, 23, 36, 0.65);
+    backdrop-filter: blur(12px);
+  }
+
+  .button-secondary:hover {
+    border-color: rgba(139, 213, 255, 0.5);
+    background: rgba(20, 38, 57, 0.85);
+  }
+
+  .status-card {
+    position: absolute;
+    right: clamp(24px, 5vw, 80px);
+    bottom: 48px;
+
+    padding: 13px 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    background: var(--surface);
+    backdrop-filter: blur(14px);
+  }
+
+  .status-dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+    background: #58d68d;
+
+    box-shadow:
+      0 0 0 5px rgba(88, 214, 141, 0.12);
+
+    animation:
+      pulse 2s ease-in-out infinite;
+  }
+
+  .status-card p {
+    margin: 0;
+  }
+
+  .status-label {
+    color: var(--text-muted);
+    font-size: 9px;
+    letter-spacing: 0.18em;
+  }
+
+  .status-value {
+    margin-top: 3px !important;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 48px;
+    left: clamp(24px, 5vw, 80px);
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    color: var(--text-muted);
+
+    font-size: 9px;
+    letter-spacing: 0.18em;
+
+    text-decoration: none;
+  }
+
+  .scroll-line {
+    width: 50px;
+    height: 1px;
+
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .scroll-line::after {
+    content: "";
+
+    display: block;
+
+    width: 45%;
+    height: 100%;
+
+    background: var(--primary);
+
+    animation:
+      scrollLine 1.8s ease-in-out infinite;
+  }
+
+  /* PROFILE SECTION */
+
+  .profile-section {
+    min-height: 100vh;
+    padding: 100px max(16px, 6vw);
+
+    border-top:
+      1px solid rgba(255, 255, 255, 0.05);
+
+    background:
+      radial-gradient(
+        circle at 20% 20%,
+        rgba(34, 98, 151, 0.16),
+        transparent 38%
+      ),
+      #070b12;
+  }
+
+  .profile-container {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    border:
+      1px solid rgba(139, 213, 255, 0.12);
+
+    background:
+      linear-gradient(
+        180deg,
+        rgba(15, 26, 48, 0.96),
+        rgba(8, 15, 29, 0.96)
+      );
+
+    box-shadow:
+      0 30px 90px rgba(0, 0, 0, 0.38),
+      0 0 70px rgba(26, 101, 151, 0.08);
+  }
+
+  .profile-header {
+    min-height: 230px;
+    padding: 34px;
+
+    display: grid;
+    grid-template-columns:
+      165px minmax(0, 1fr) 220px;
+
+    gap: 28px;
+    align-items: start;
+
+    background:
+      radial-gradient(
+        circle at 65% 40%,
+        rgba(74, 70, 165, 0.25),
+        transparent 40%
+      ),
+      linear-gradient(
+        135deg,
+        rgba(12, 24, 47, 0.97),
+        rgba(24, 28, 67, 0.94)
+      );
+  }
+
+  .avatar-frame {
+    position: relative;
+
+    width: 165px;
+    height: 165px;
+    padding: 5px;
+
+    background:
+      linear-gradient(
+        135deg,
+        #66c0f4,
+        #7567d9,
+        #e65b9b
+      );
+
+    box-shadow:
+      0 15px 35px rgba(0, 0, 0, 0.35);
+  }
+
+  .avatar-placeholder {
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    place-items: center;
+
+    background:
+      radial-gradient(
+        circle at 50% 30%,
+        rgba(102, 192, 244, 0.3),
+        transparent 32%
+      ),
+      linear-gradient(
+        135deg,
+        #17314e,
+        #091421
+      );
+  }
+
+  .avatar-placeholder span {
+    color: #8bd5ff;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 84px;
+    font-weight: 700;
+  }
+
+  .online-indicator {
+    position: absolute;
+    right: -5px;
+    bottom: -5px;
+
+    width: 22px;
+    height: 22px;
+
+    border: 4px solid #101a2d;
+    border-radius: 50%;
+
+    background: #57cbde;
+
+    box-shadow:
+      0 0 18px rgba(87, 203, 222, 0.7);
+  }
+
+  .profile-name-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .profile-identity h2 {
+    margin: 0;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(40px, 6vw, 58px);
+    line-height: 1;
+  }
+
+  .profile-status {
+    padding: 6px 10px;
+
+    border:
+      1px solid rgba(87, 203, 222, 0.35);
+
+    background:
+      rgba(87, 203, 222, 0.09);
+
+    color: #57cbde;
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+
+    text-transform: uppercase;
+  }
+
+  .profile-location {
+    margin: 14px 0 0;
+
+    color: var(--text-muted);
+    font-size: 12px;
+  }
+
+  .profile-role {
+    margin: 18px 0 0;
+
+    color: var(--primary-light);
+
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .profile-description {
+    max-width: 550px;
+    margin: 13px 0 0;
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .level-card {
+    padding: 17px;
+
+    border: 1px solid var(--border);
+
+    background:
+      rgba(5, 12, 28, 0.56);
+  }
+
+  .level-title {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .level-number {
+    width: 64px;
+    height: 64px;
+    margin-top: 15px;
+
+    display: grid;
+    place-items: center;
+
+    border: 3px solid #69bf5d;
+    border-radius: 50%;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 27px;
+  }
+
+  .level-progress {
+    height: 6px;
+    margin-top: 17px;
+
+    overflow: hidden;
+
+    background:
+      rgba(255, 255, 255, 0.08);
+  }
+
+  .level-progress span {
+    display: block;
+
+    width: var(--progress);
+    height: 100%;
+
+    background:
+      linear-gradient(
+        90deg,
+        #1b6c9c,
+        #8bd5ff
+      );
+  }
+
+  .level-caption {
+    margin: 11px 0 0;
+
+    color: var(--text-muted);
+
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  .journey-story {
+    margin: 12px;
+    padding: 32px;
+
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1fr) 150px;
+
+    gap: 24px;
+    align-items: center;
+
+    background:
+      linear-gradient(
+        110deg,
+        rgba(70, 18, 65, 0.88),
+        rgba(13, 31, 71, 0.92)
+      );
+  }
+
+  .journey-label {
+    margin: 0;
+
+    color: #ff86bd;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+  }
+
+  .journey-story h2 {
+    margin: 9px 0 0;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.05;
+  }
+
+  .journey-story h2 span {
+    display: block;
+    color: var(--primary-light);
+  }
+
+  .journey-story > div > p:last-child {
+    max-width: 720px;
+    margin: 17px 0 0;
+
+    color: #c2c9d5;
+
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .new-game-card {
+    min-height: 130px;
+
+    display: grid;
+    place-content: center;
+
+    border:
+      1px solid rgba(255, 255, 255, 0.13);
+
+    background:
+      rgba(5, 11, 25, 0.28);
+
+    text-align: center;
+  }
+
+  .new-game-card strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 52px;
+  }
+
+  .new-game-card span {
+    color: var(--primary-light);
+
+    font-size: 9px;
+    letter-spacing: 0.17em;
+  }
+
+  .profile-content {
+    padding: 0 12px 12px;
+
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1fr) 270px;
+
+    gap: 12px;
+  }
+
+  .profile-panel,
+  .profile-sidebar {
+    border:
+      1px solid rgba(255, 255, 255, 0.04);
+
+    background:
+      rgba(14, 24, 46, 0.9);
+  }
+
+  .panel-header {
+    min-height: 42px;
+    padding: 10px 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background:
+      rgba(40, 53, 86, 0.82);
+  }
+
+  .panel-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .panel-header span {
+    color: var(--text-muted);
+
+    font-size: 9px;
+    text-transform: uppercase;
+  }
+
+  .statistics-grid {
+    padding: 16px;
+
+    display: grid;
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+
+    gap: 9px;
+
+    background:
+      linear-gradient(
+        110deg,
+        rgba(67, 18, 57, 0.72),
+        rgba(18, 30, 68, 0.84)
+      );
+  }
+
+  .statistic-card {
+    min-height: 110px;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background:
+      rgba(4, 8, 20, 0.27);
+
+    text-align: center;
+  }
+
+  .statistic-card strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(23px, 4vw, 37px);
+  }
+
+  .statistic-card span {
+    margin-top: 7px;
+
+    color: #c5ccd7;
+    font-size: 9px;
+  }
+
+  .skill-list {
+    padding: 16px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .skill-list span {
+    padding: 7px 9px;
+
+    border: 1px solid var(--border);
+
+    background:
+      rgba(102, 192, 244, 0.06);
+
+    color: #c3d3df;
+    font-size: 9px;
+  }
+
+  /* PLACEHOLDER SECTIONS */
+
+  .placeholder-section {
+    min-height: 75vh;
+    padding: 120px max(24px, 10vw);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    border-top:
+      1px solid rgba(255, 255, 255, 0.05);
+
+    background:
+      radial-gradient(
+        circle at 80% 20%,
+        rgba(36, 101, 143, 0.08),
+        transparent 35%
+      ),
+      var(--background);
+  }
+
+  .placeholder-section:nth-child(odd) {
+    background:
+      radial-gradient(
+        circle at 20% 30%,
+        rgba(36, 101, 143, 0.08),
+        transparent 35%
+      ),
+      var(--background-soft);
+  }
+
+  .section-number {
+    margin: 0 0 16px;
+
+    color: var(--primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+  }
+
+  .placeholder-section h2 {
+    margin: 0;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(42px, 7vw, 86px);
+    letter-spacing: -0.04em;
+  }
+
+  .placeholder-section > p:last-child {
+    width: min(100%, 650px);
+    margin: 20px 0 0;
+
+    color: var(--text-muted);
+    line-height: 1.8;
+  }
+
+  /* ANIMATIONS */
+
+  @keyframes float {
+    from {
+      transform:
+        translate3d(-20px, -10px, 0)
+        scale(1);
+    }
+
+    to {
+      transform:
+        translate3d(30px, 25px, 0)
+        scale(1.12);
+    }
+  }
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.6;
+      transform: scale(0.85);
+    }
+  }
+
+  @keyframes scrollLine {
+    from {
+      transform: translateX(-110%);
+    }
+
+    to {
+      transform: translateX(250%);
+    }
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .profile-header {
+      grid-template-columns:
+        145px minmax(0, 1fr);
+    }
+
+    .avatar-frame {
+      width: 145px;
+      height: 145px;
+    }
+
+    .level-card {
+      grid-column: 1 / -1;
+    }
+
+    .profile-content {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 760px) {
+    .navbar {
+      min-height: 70px;
+    }
+
+    nav {
+      display: none;
+    }
+
+    .hero {
+      padding-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(70px, 25vw, 130px);
+    }
+
+    .status-card {
+      right: 24px;
+      bottom: 26px;
+    }
+
+    .scroll-indicator {
+      display: none;
+    }
+
+    .introduction {
+      max-width: 420px;
+    }
+  }
+
+  @media (max-width: 680px) {
+    .profile-section {
+      padding-inline: 0;
+    }
+
+    .profile-header {
+      padding: 24px 18px;
+
+      grid-template-columns:
+        100px minmax(0, 1fr);
+
+      gap: 16px;
+    }
+
+    .avatar-frame {
+      width: 100px;
+      height: 100px;
+    }
+
+    .avatar-placeholder span {
+      font-size: 48px;
+    }
+
+    .profile-description {
+      grid-column: 1 / -1;
+    }
+
+    .journey-story {
+      padding: 24px 19px;
+      grid-template-columns: 1fr;
+    }
+
+    .new-game-card {
+      display: none;
+    }
+
+    .statistics-grid {
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 480px) {
+    .eyebrow {
+      font-size: 9px;
+      letter-spacing: 0.24em;
+    }
+
+    .profession {
+      max-width: 310px;
+      margin-inline: auto;
+      line-height: 1.7;
+    }
+
+    .status-card {
+      right: 50%;
+      transform: translateX(50%);
+      white-space: nowrap;
+    }
+  }
+
+  @media (max-width: 450px) {
+    .profile-header {
+      grid-template-columns: 1fr;
+    }
+
+    .avatar-frame {
+      width: 120px;
+      height: 120px;
+    }
+
+    .profile-description {
+      grid-column: auto;
+    }
+
+    .statistics-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ACCESSIBILITY */
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    h1 {
+      transform: none !important;
+    }
+  }
+</style>

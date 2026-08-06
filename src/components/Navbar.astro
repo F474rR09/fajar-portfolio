@@ -1,0 +1,108 @@
+<header class="navbar">
+  <a
+    class="logo"
+    href="#home"
+    aria-label="Kembali ke halaman utama"
+  >
+    F<span>.</span>
+  </a>
+
+  <nav aria-label="Navigasi utama">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<style>
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    width: 100%;
+    min-height: 82px;
+    padding: 0 clamp(24px, 6vw, 96px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+      180deg,
+      rgba(7, 11, 18, 0.96),
+      rgba(7, 11, 18, 0)
+    );
+  }
+
+  .logo {
+    color: #f4f8fc;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .logo span {
+    color: #66c0f4;
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 3vw, 42px);
+  }
+
+  nav a {
+    position: relative;
+
+    color: #9cabbd;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    transition:
+      color 180ms ease,
+      transform 180ms ease;
+  }
+
+  nav a::after {
+    content: "";
+
+    position: absolute;
+    right: 0;
+    bottom: -8px;
+    left: 0;
+
+    height: 1px;
+
+    background: #66c0f4;
+    transform: scaleX(0);
+
+    transition: transform 180ms ease;
+  }
+
+  nav a:hover {
+    color: #f4f8fc;
+    transform: translateY(-2px);
+  }
+
+  nav a:hover::after {
+    transform: scaleX(1);
+  }
+
+  @media (max-width: 760px) {
+    .navbar {
+      min-height: 70px;
+    }
+
+    nav {
+      display: none;
+    }
+  }
+</style>
